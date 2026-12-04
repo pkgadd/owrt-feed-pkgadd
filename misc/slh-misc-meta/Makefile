@@ -7,7 +7,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=slh-misc-meta
-PKG_SOURCE_DATE:=2026-11-14
+PKG_SOURCE_DATE:=2026-12-02
 PKG_RELEASE:=1
 PKG_MAINTAINER:=Stefan Lippers-Hollmann <s.l-h@gmx.de>
 
@@ -216,7 +216,6 @@ define Package/slh-misc-luci-statistics
 	+collectd-mod-ping \
 	+collectd-mod-snmp \
 	+collectd-mod-thermal \
-	+collectd-mod-uptime \
 	+collectd-mod-wireless
 
   # only available on selected targets
