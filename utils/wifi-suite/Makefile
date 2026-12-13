@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2023 Stefan Lippers-Hollmann <s.l-h@gmx.de>
+# Copyright (C) 2023-2026 Stefan Lippers-Hollmann <s.l-h@gmx.de>
 #
 # This is free software, licensed under the GPLv2 (only) License.
 #
@@ -8,7 +8,7 @@ include $(TOPDIR)/rules.mk
 include $(INCLUDE_DIR)/version.mk
 
 PKG_NAME:=wifi-suite
-PKG_SOURCE_DATE:=2023-12-04
+PKG_SOURCE_DATE:=2026-11-22
 PKG_RELEASE:=1
 PKG_MAINTAINER:=Stefan Lippers-Hollmann <s.l-h@gmx.de>
 
