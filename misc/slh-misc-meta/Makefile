@@ -7,7 +7,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=slh-misc-meta
-PKG_SOURCE_DATE:=2026-12-02
+PKG_SOURCE_DATE:=2026-12-13
 PKG_RELEASE:=1
 PKG_MAINTAINER:=Stefan Lippers-Hollmann <s.l-h@gmx.de>
 
@@ -179,6 +179,16 @@ define Package/slh-misc-32m
   # exfat-utils
   DEPENDS+= \
 	+exfat-mkfs
+
+  # infobash
+  DEPENDS+= \
+	+TARGET_x86:infobash \
+	+TARGET_x86_64:infobash \
+	+TARGET_mediatek:infobash \
+	+TARGET_ipq40xx:infobash \
+	+TARGET_ipq806x:infobash \
+	+TARGET_qualcommax_ipq60xx:infobash \
+	+TARGET_qualcommax_ipq807x:infobash
 
   # ntfs
   DEPENDS+= \
