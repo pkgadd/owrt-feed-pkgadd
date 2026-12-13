@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2018-2019 Stefan Lippers-Hollmann <s.l-h@gmx.de>
+# Copyright (C) 2018-2026 Stefan Lippers-Hollmann <s.l-h@gmx.de>
 #
 # This is free software, licensed under the ISC License.
 #
@@ -8,14 +8,14 @@ include $(TOPDIR)/rules.mk
 include $(INCLUDE_DIR)/version.mk
 
 PKG_NAME:=infobash
-PKG_VERSION:=3.66
+PKG_VERSION:=3.67
 PKG_RELEASE:=1
 PKG_MAINTAINER:=Stefan Lippers-Hollmann <s.l-h@gmx.de>
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/fullstory/infobash
-PKG_SOURCE_VERSION:=3edf448876d979d98a78b298217a9f13c6867dac
-PKG_MIRROR_HASH:=01e3f8301971589748b38ded55ddde33f63402ad1fea36ff11780d745981db05
+PKG_SOURCE_VERSION:=40e3396f4b53dd5ff91455b69f2c075c4e036baf
+PKG_MIRROR_HASH:=599fd1367608c5f455d81ad03a78c8911d85322c972a05e7084d02992cb652ed
 
 PKG_LICENSE:=GPL-2.0-or-later
 PKG_LICENSE_FILES:=debian/copyright

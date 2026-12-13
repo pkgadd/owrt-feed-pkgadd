@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2019-2024 Stefan Lippers-Hollmann <s.l-h@gmx.de>
+# Copyright (C) 2019-2026 Stefan Lippers-Hollmann <s.l-h@gmx.de>
 #
 # This is free software, licensed under the ISC License.
 #
